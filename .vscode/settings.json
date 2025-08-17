@@ -1,0 +1,15 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5433,
+            "driver": "PostgreSQL",
+            "name": "postgres",
+            "database": "case_studies",
+            "username": "postgres",
+            "connectionTimeout": 30,
+            "password": "N@idu898"
+        }
+    ]
+}
